@@ -172,7 +172,7 @@ Fine-tuning and customization are critical factors when choosing a model because
 
 - **Full online study guide & flashcards:** [Generative AI Leader Study Guide on PassIT](https://passitstudy.com/en/guides/gcp_genai_l_26/)
 - **5 more explained exam questions:** [Generative AI Leader Free Exam Questions](https://passitstudy.com/en/certifications/gcp_genai_l_26/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free Generative AI Leader mock exam](https://passitstudy.com/en/demo/gcp_genai_l_26/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free Generative AI Leader practice exam](https://passitstudy.com/en/exam/gcp_genai_l_26/)
 - **Complete bank (208 explained questions, 150 flashcards, 33 cheat-sheet cards, 6 guide chapters, €2.99 one-time, no subscription):** [Generative AI Leader Certification Pack](https://passitstudy.com/en/certifications/gcp_genai_l_26/)
 
 ## Disclaimer
